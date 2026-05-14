@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Unidad I - Lenguaje Oral vs Escrito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        
+        <!-- NUEVO HEADER: Logo LUZ y Título -->
+        <header class="top-header">
+            <div class="logo-container">
+                <!-- URL de una versión PNG transparente del logo de LUZ -->
+                <img src="Uru logo.png" alt="Logo Universidad Rafael Urdaneta" class="logo">
+            </div>
+            <div class="header-title">
+                <h2>Infografia interactiva</h2>
+            </div>
+            <!-- Espacio vacío para balancear el flexbox y mantener el título al centro -->
+            <div class="header-spacer"></div> 
+        </header>
+
+    
+        
+
+        <div class="main-title">
+            <h1>Proyectos de ingeniería</h1>
+            <p>Metodologia de proyectos</p>
+        </div>
+
+        <nav class="tabs">
+            <button class="tab-btn active" id="btn-definicion">¿Qué es  ?</button>
+            <button class="tab-btn" id="btn-caracteristicas">Características</button>
+            <button class="tab-btn" id="btn-elementos">Elementos</button>
+            <button class="tab-btn" id="btn-ventajas">Ventajas y Desventajas</button>
+        </nav>
+
+        
+        
+
+        <!-- Botones de Navegación -->
+
+        <!-- Contenedor Principal (Dos columnas paralelas) -->
+         <div class="comparison-grid" id="sec-definicion">
+            <section class="column oral-col">
+                <div class="col-title">
+                    <h2>📌 ¿Qué es un proyecto de ingenieria?</h2>
+                </div>
+                <div class="col-content">
+                    <div class="info-card">
+                        <h3>Definición</h3>
+                        <p>Es un esfuerzo temporal, estructurado y multidisciplinario que aplica principios matemáticos, científicos y tecnológicos para resolver un problema específico, optimizar procesos o crear un producto único. Tiene un inicio y fin definidos, sujetos a restricciones de tiempo, costo y alcance.</p>
+                    </div>
+                    <div class="image-container" style="text-align: center; margin-top: 15px;">
+                
+            </div>
+                </div>
+            </section>
+
+            <section class="column escrito-col">
+            <div class="col-title">
+            <h2>🏭 Ejemplos en el ambito industrial</h2>
+        </div>
+        <div class="col-content">
+            <div class="info-card">
+                <h3>1. Ingeniería Mecánica e Industrial</h3>
+                <p><strong>Automatización de Línea de Ensamblaje:</strong> Diseño e instalación de brazos robóticos y cintas transportadoras para aumentar la velocidad de producción.</p>
+                
+            </div>
+            <div class="info-card">
+                <h3>2. Ingeniería Química y de Procesos</h3>
+                <p><strong>Planta de Tratamiento de Efluentes:</strong> Diseño de un sistema de filtrado y neutralización de químicos para que el agua de desecho de la fábrica cumpla normas ambientales.</p>
+                
+            </div>
+            <div class="info-card">
+                <h3>3. Ingeniería de Sistemas y Computación</h3>
+                <p><strong>Implementación de Sistema MES/ERP:</strong> Instalación de software para monitorear en tiempo real el inventario, el estado de las máquinas y la eficiencia del personal.</p>
+                
+            </div>
+        </div>
+    </section>
+        </div>
+
+        <div class="comparison-grid hidden" id="sec-caracteristicas">
+            <section class="column oral-col">
+                <div class="col-content">
+                    <div class="info-card">
+                        <h3>Singularidad</h3>
+                        <p>Cada proyecto es único, siempre presentará variaciones en el contexto o requisitos.</p>
+                        <button class="popup-trigger" data-info="carac-1">Ver más ➕</button>
+                    </div>
+                    <div class="info-card">
+                        <h3>Interdependencia de tareas</h3>
+                        <p>Las actividades forman una ruta crítica y no están aisladas.</p>
+                        <button class="popup-trigger" data-info="carac-2">Ver más ➕</button>
+                    </div>
+                </div>
+            </section>
+            <section class="column escrito-col">
+                <div class="col-content">
+                    <div class="info-card">
+                        <h3>Ciclo de vida definido</h3>
+                        <p>Atraviesan fases de inicio, planificación, ejecución, control y cierre.</p>
+                        <button class="popup-trigger" data-info="carac-3">Ver más ➕</button>
+                    </div>
+                    <div class="info-card">
+                        <h3>Multidisciplinariedad</h3>
+                        <p>Requieren la convergencia de especialistas técnicos y gestores.</p>
+                        <button class="popup-trigger" data-info="carac-4">Ver más ➕</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="comparison-grid hidden" id="sec-elementos">
+    <section class="column oral-col">
+        <div class="col-content">
+            <div class="info-card">
+                <h3>🎯 Alcance (Scope)</h3>
+                <p>No solo define los objetivos, sino los límites críticos del proyecto. En una fábrica, evita el "scope creep" (crecimiento descontrolado) que agota los recursos presupuestados.</p>
+            </div>
+            <div class="info-card">
+                <h3>📅 Cronograma</h3>
+                <p>Es la ruta crítica del tiempo. Establece dependencias: por ejemplo, la maquinaria no se instala hasta que la base civil y las tomas eléctricas estén certificadas.</p>
+            </div>
+            <div class="info-card">
+                <h3>💰 Presupuesto</h3>
+                <p>Incluye el CAPEX (inversión inicial) y estimaciones de OPEX (costos operativos). Debe considerar siempre un margen de contingencia para fluctuaciones de precios.</p>
+            </div>
+        </div>
+    </section>
+    <section class="column escrito-col">
+        <div class="col-content">
+            <div class="info-card">
+                <h3>🛠️ Recursos</h3>
+                <p>Gestión del capital humano (especialistas), infraestructura y materias primas. En ingeniería industrial, implica coordinar logística de equipos pesados.</p>
+            </div>
+            <div class="info-card">
+                <h3>📜 Calidad y Normativa</h3>
+                <p>Asegura el cumplimiento de estándares internacionales (ISO, IEEE). Incluye protocolos de pruebas FAT (en fábrica) y SAT (en sitio) antes de la entrega final.</p>
+            </div>
+            <div class="info-card">
+                <h3>👥 Interesados (Stakeholders)</h3>
+                <p>Gestión de expectativas de los clientes, operarios de planta, proveedores y entes reguladores ambientales que afectan el éxito del proyecto.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+        <div class="comparison-grid hidden" id="sec-ventajas">
+    <section class="column oral-col">
+        <div class="col-title"><h2>✅ Ventajas</h2></div>
+        <div class="col-content">
+            <div class="info-card pro-card">
+                <ul class="lista-pros-contras">
+                    <li><strong>Optimización Operativa:</strong> La estandarización de procesos permite detectar cuellos de botella antes de que afecten la producción masiva.</li>
+                    <li><strong>Seguridad Industrial:</strong> Un proyecto bien planificado integra protocolos de seguridad desde el diseño, reduciendo drásticamente los accidentes laborales.</li>
+                    <li><strong>Escalabilidad:</strong> Permite que la fábrica crezca de forma modular, añadiendo nuevas líneas de producción sin detener las operaciones actuales.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="column escrito-col">
+        <div class="col-title"><h2>⚠️ Desventajas / Riesgos</h2></div>
+        <div class="col-content">
+            <div class="info-card con-card">
+                <ul class="lista-pros-contras">
+                    <li><strong>Inversión Inicial Elevada:</strong> Los proyectos industriales requieren un desembolso importante de capital antes de empezar a generar retorno económico.</li>
+                    <li><strong>Interrupción de Operaciones:</strong> Si no se planifica el "tiempo de inactividad", la implementación puede frenar la producción y afectar las entregas actuales.</li>
+                    <li><strong>Obsolescencia Tecnológica:</strong> El riesgo de que la tecnología elegida sea superada por una nueva versión antes de que el proyecto haya recuperado su inversión.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</div>
+
+        
+
+        <!-- Pop-up (Oculto por defecto) -->
+        <div id="info-modal" class="modal hidden">
+            <div class="modal-box">
+                <button class="close-btn" id="close-modal">&times;</button>
+                <h3 id="modal-title">Título</h3>
+                <p id="modal-text">Explicación.</p>
+            </div>
+        </div>
+
+        <!-- Modal de Fuentes Bibliográficas (Oculto por defecto) -->
+
+
+        <!-- NUEVO FOOTER -->
+        <footer class="main-footer">
+            <p>Metodologia de proyectos - Sección R</p>
+            <p>Alan Hernandez - CI: 33.104.854</p>
+        </footer>
+
+        
+
+    </main>
+
+    <!-- Enlazaremos el archivo de JavaScript al final para la interactividad -->
+    <script src="script.js"></script>
+</body>
+</html>

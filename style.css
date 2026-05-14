@@ -1,0 +1,335 @@
+/* Paleta de colores lógica y tipografía base */
+:root {
+    --bg-main: #f8f9fa; /* Fondo general neutro y claro */
+    --text-main: #2d3436; /* Texto oscuro para legibilidad */
+    
+    /* Lenguaje Oral: Cálido */
+    --oral-light: #fff3e0;
+    --oral-border: #ffb74d;
+    
+    /* Lenguaje Escrito: Frío */
+    --escrito-light: #e3f2fd;
+    --escrito-border: #64b5f6;
+    
+    /* Interfaz */
+    --btn-bg: #ffffff;
+    --btn-active: #2d3436;
+    --btn-active-text: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.main-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.main-header h1 {
+    font-size: 2.2rem;
+    color: var(--text-main);
+}
+
+/* Navegación por botones */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.tab-btn {
+    padding: 0.8rem 1.5rem;
+    border: 2px solid #ddd;
+    background-color: var(--btn-bg);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+    border-color: var(--btn-active);
+}
+
+.tab-btn.active {
+    background-color: var(--btn-active);
+    color: var(--btn-active-text);
+    border-color: var(--btn-active);
+}
+
+/* Las Dos Columnas Paralelas */
+.comparison-grid {
+    display: flex;
+    gap: 2rem;
+}
+
+.column {
+    flex: 1;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.oral-col {
+    background-color: var(--oral-light);
+    border-top: 5px solid var(--oral-border);
+}
+
+.escrito-col {
+    background-color: var(--escrito-light);
+    border-top: 5px solid var(--escrito-border);
+}
+
+.col-title {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Tarjetas de información base */
+.card.placeholder {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    color: #666;
+    border: 1px dashed #ccc;
+}
+
+/* Base del Modal (Pop-up) oculto */
+.hidden {
+    display: none !important;
+}
+
+.modal {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* --- NUEVOS ESTILOS: HEADER --- */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0.5rem; /* Reducido */
+    margin-bottom: 1.5rem;  /* Reducido */
+}
+
+.logo-container {
+    flex: 1;
+}
+
+.logo {
+    width: 50px; /* Reducido de 80px a 50px */
+    height: auto;
+}
+
+.header-title {
+    flex: 2;
+    text-align: center;
+}
+
+.header-title h2 {
+    font-size: 1.2rem; /* Reducido de 1.5rem a 1.2rem */
+    color: #4a4a4a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.header-spacer {
+    flex: 1; 
+}
+
+.main-title {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.main-title h1 {
+    font-size: 2.2rem;
+    color: var(--text-main);
+}
+
+/* --- ESTILOS DE LAS TARJETAS (CARACTERÍSTICAS) --- */
+.info-card {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 1.2rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.info-card:hover {
+    transform: translateX(5px);
+}
+
+.oral-col .info-card { border-left-color: var(--oral-border); }
+.escrito-col .info-card { border-left-color: var(--escrito-border); }
+
+.info-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 0.8rem;
+    color: #555;
+}
+
+/* Botones para Pop-ups */
+.popup-trigger {
+    background-color: var(--bg-main);
+    border: 1px solid #bbb;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.popup-trigger:hover {
+    background-color: #e0e0e0;
+}
+
+/* --- NUEVOS ESTILOS: FOOTER --- */
+.main-footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid #ddd;
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.main-footer p {
+    font-weight: bold;
+}
+
+
+/* --- ESTILOS PARA VENTAJAS Y LIMITACIONES --- */
+
+.lista-pros-contras {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.lista-pros-contras li {
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #444;
+    padding-left: 1rem;
+    position: relative;
+}
+
+.lista-pros-contras li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #888;
+    font-weight: bold;
+}
+
+/* Bordes de color para reforzar el concepto visual */
+.pro-card {
+    border-left: 4px solid #4CAF50 !important; /* Verde para ventajas */
+}
+
+.con-card {
+    border-left: 4px solid #F44336 !important; /* Rojo para limitaciones */
+}
+
+
+/* --- ESTILOS DEL BOTÓN FIJO Y MODAL DE FUENTES --- */
+
+.floating-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #2d3436;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 50; /* Asegura que esté por encima de las tarjetas */
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.floating-btn:hover {
+    background-color: #0984e3;
+    transform: translateY(-3px);
+}
+
+/* Estilo específico para la caja del modal de fuentes */
+.fuentes-box {
+    max-width: 600px; /* Un poco más ancho que los pop-ups normales */
+}
+
+.fuentes-lista {
+    margin-top: 1.5rem;
+    padding-left: 1.5rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+.fuentes-lista li {
+    margin-bottom: 1rem;
+}
